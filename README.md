@@ -25,7 +25,7 @@ This program will use the gensim language model 'glove-wiki-gigaword-50' to extr
 search term like the word 'dog', 'mother', 'love' etc., and apply it to a dataset containing 57.650 songs, to determine how
 many percentage of a given artist's songs contains at least 1 of the 10 words.
 
-## Portfolio 3: Emotion analysis with a pre-trained language model
+## Portfolio 4: Emotion analysis with a pre-trained language model
 This program contains a script that will load a csv file of all lines from all 8 seasons of the popular television show Game
 of Thrones (GoT) to perform some computational text analysis. Using a pretrained sentiment analysis model, the
 emotion-english-distilroberta-base, an emotion for each line is extracted being either anger, disgust, fear, joy, neutral,
